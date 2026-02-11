@@ -43,12 +43,6 @@ Java enterprise application using Java EE, JDBC, role-based access control
 
 ---
 
-## 💼 Experience
-.NET Developer Intern @ JayamSoft Global Service LLP  
-Worked on ASP.NET applications, CRUD operations, and responsive UI design.
-
----
-
 ## 📫 Connect with me
 LinkedIn: https://linkedin.com/in/vignesh-chitroda  
 Email: vigneshchitroda@gmail.com
